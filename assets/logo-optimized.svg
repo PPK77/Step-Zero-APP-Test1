@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 218 48" width="436" height="96" role="img" aria-label="STEP ZERO Logo">
+  <defs>
+    <linearGradient id="szStrideLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="szBarLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+  </defs>
+  <!-- Stylized S Stride / Caliper Mark preserving user's exact geometry -->
+  <path d="M 18 4 L 22.8 8.6 L 17.6 13.8 L 25.4 43 L 11.8 43 L 11.8 38.2 L 17.2 38.2 L 10.2 12.2 Z" fill="url(#szStrideLight)"/>
+  <!-- Kinetic Velocity Underline under TEP -->
+  <rect x="30" y="38.2" width="54" height="4.8" rx="1.6" fill="url(#szBarLight)"/>
+  <!-- Wordmark -->
+  <text x="31" y="33.5" font-family="Manrope, 'Noto Sans TC', Arial Black, sans-serif" font-size="25.5" font-weight="800" letter-spacing="1.2">
+    <tspan fill="#0F172A">TEP</tspan>
+    <tspan dx="6" fill="#0D9488">ZERO</tspan>
+  </text>
+</svg>
